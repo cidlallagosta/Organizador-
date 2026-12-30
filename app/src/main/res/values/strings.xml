@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Organizador</string>
+    <string name="nav_today">Hoy</string>
+    <string name="nav_tasks">Tareas</string>
+    <string name="nav_agenda">Agenda</string>
+    <string name="nav_notes">Notas</string>
+    <string name="action_new">Nuevo</string>
+    <string name="action_save">Guardar</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_delete">Eliminar</string>
+    <string name="action_edit">Editar</string>
+    <string name="action_close">Cerrar</string>
+    <string name="action_undo">Deshacer</string>
+    <string name="action_search">Buscar</string>
+    <string name="action_settings">Ajustes</string>
+    <string name="action_clear_search">Limpiar búsqueda</string>
+    <string name="action_back_to_today">Ir a hoy</string>
+    <string name="content_desc_empty_tasks">Ilustración de cuaderno abierto con pluma sobre escritorio limpio</string>
+    <string name="content_desc_empty_notes">Ilustración de tarjetas de papel con clip y lápiz</string>
+    <string name="content_desc_pin_note">Fijar nota</string>
+    <string name="content_desc_unpin_note">Desfijar nota</string>
+    <string name="content_desc_prev_month">Mes anterior</string>
+    <string name="content_desc_next_month">Mes siguiente</string>
+    <string name="content_desc_toggle_task">Marcar tarea como completada</string>
+    <string name="content_desc_toggle_view">Cambiar vista de notas</string>
+</resources>
