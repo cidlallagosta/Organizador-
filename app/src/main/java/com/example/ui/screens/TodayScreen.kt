@@ -214,7 +214,7 @@ fun TodayScreen(
               else -> "Prueba otro filtro o añade una nueva tarea para hoy."
             }
           IllustratedEmptyState(
-            imageResId = R.drawable.img_empty_tasks_1798620549631,
+            imageResId = R.drawable.img_empty_tasks_1798893720112,
             imageContentDescription = stringResource(R.string.content_desc_empty_tasks),
             title = emptyTitle,
             subtitle = emptySubtitle,

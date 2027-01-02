@@ -438,7 +438,7 @@ fun OrganizadorApp(viewModel: OrganizerViewModel) {
           onSelectThemeMode = viewModel::setThemeMode,
           onCopySummary = {
             val clipboard = context.getSystemService(Context.CLIPBOARD_SERVICE) as ClipboardManager
-            clipboard.setPrimaryClip(ClipData.newPlainText("Resumen Organizador", uiState.buildPlainTextSummary()))
+            clipboard.setPrimaryClip(ClipData.newPlainText("Resumen ORGANIZADOR", uiState.buildPlainTextSummary()))
             scope.launch {
               snackbarHostState.showSnackbar("Resumen copiado al portapapeles")
             }

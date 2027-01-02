@@ -22,6 +22,6 @@ dependencyResolutionManagement {
   }
 }
 
-rootProject.name = "Organizador"
+rootProject.name = "ORGANIZADOR"
 
 include(":app")

@@ -145,7 +145,7 @@ fun NotesScreen(
       if (filteredNotes.isEmpty()) {
         item {
           IllustratedEmptyState(
-            imageResId = R.drawable.img_empty_notes_1798620550686,
+            imageResId = R.drawable.img_empty_notes_1798893720222,
             imageContentDescription = stringResource(R.string.content_desc_empty_notes),
             title = if (searchQuery.isNotBlank()) "Sin coincidencias" else "Tu cuaderno está abierto",
             subtitle =

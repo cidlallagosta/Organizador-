@@ -183,7 +183,7 @@ fun TasksScreen(
       if (filteredTasks.isEmpty()) {
         item {
           IllustratedEmptyState(
-            imageResId = R.drawable.img_empty_tasks_1798620549631,
+            imageResId = R.drawable.img_empty_tasks_1798893720112,
             imageContentDescription = stringResource(R.string.content_desc_empty_tasks),
             title = if (searchQuery.isNotBlank()) "Sin resultados" else "No hay tareas aquí",
             subtitle =

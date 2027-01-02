@@ -86,7 +86,7 @@ data class OrganizerUiState(
 
   fun buildPlainTextSummary(): String {
     val sb = StringBuilder()
-    sb.appendLine("Organizador — ${DateUtils.formatFullDateHeader(todayEpochDay)}")
+    sb.appendLine("ORGANIZADOR — ${DateUtils.formatFullDateHeader(todayEpochDay)}")
     sb.appendLine()
     val pending = tasks.filter { !it.completed && (it.dueDateEpochDay == null || it.dueDateEpochDay <= todayEpochDay) }
       .sortedWith(compareBy({ it.dueDateEpochDay ?: Long.MAX_VALUE }, { TaskPriority.fromKey(it.priority).sortRank }))
