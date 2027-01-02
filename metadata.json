@@ -1,6 +1,6 @@
 {
-  "name": "ORGANIZADOR",
-  "description": "Organizador personal de tareas, agenda y notas guardadas en el dispositivo.",
+  "name": "Mi Cajón IA",
+  "description": "Cajón de aplicaciones instaladas con clasificación automática por funcionalidad, IA opcional con Gemini y respaldo JSON.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

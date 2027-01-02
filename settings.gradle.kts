@@ -22,6 +22,6 @@ dependencyResolutionManagement {
   }
 }
 
-rootProject.name = "ORGANIZADOR"
+rootProject.name = "Mi Cajón IA"
 
 include(":app")
